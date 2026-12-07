@@ -1,5 +1,6 @@
 (function(){
 'use strict';
+Object.values(window.APP_CONTENT.courses).forEach(rows=>window.EMLVNommer('c1-resultat',rows));
 const C=window.APP_CONTENT,Store=window.APP_STORAGE,Score=window.APP_SCORING,main=document.querySelector('#main');
 const ids=Object.keys(C.blocks),exercises=C.exercises,byId=Object.fromEntries(exercises.map(e=>[e.id,e]));
 let pendingImport=null,flash='';
